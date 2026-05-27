@@ -1,0 +1,160 @@
+Crie um aplicativo/web app completo para o SUS com foco em agendamento de visitas e acompanhamento de atendimentos médicos. O projeto deve ser desenvolvido utilizando apenas HTML, CSS, JavaScript e PHP (sem frameworks obrigatórios), com código organizado, comentado e preparado para expansão futura.
+
+Objetivo do sistema:
+O aplicativo deve permitir que pacientes realizem solicitações de visitas/atendimentos médicos, acompanhem sua posição na fila de espera e visualizem informações detalhadas sobre consultas e visitas agendadas.
+
+Requisitos principais:
+
+1. Tela de Login e Cadastro
+
+* Sistema de autenticação para pacientes.
+* Cadastro contendo:
+
+  * Nome completo
+  * CPF
+  * Cartão SUS
+  * Data de nascimento
+  * Telefone
+  * Endereço
+  * E-mail
+  * Senha
+* Login utilizando CPF ou e-mail + senha.
+* Recuperação de senha simples.
+
+2. Dashboard Principal
+   Após o login, o usuário deve visualizar:
+
+* Próximas visitas/agendamentos.
+* Status atual do pedido.
+* Posição na fila de espera.
+* Últimas atualizações do atendimento.
+* Histórico de consultas/visitas anteriores.
+
+3. Sistema de Agendamento
+   O paciente deve conseguir:
+
+* Solicitar uma visita médica.
+* Escolher especialidade médica.
+* Informar sintomas e problemas detalhadamente.
+* Informar nível de urgência.
+* Escolher unidade de saúde.
+* Selecionar data preferencial.
+* Anexar documentos/imagens (opcional).
+
+O sistema deve:
+
+* Gerar número de protocolo automaticamente.
+* Salvar data e horário da solicitação.
+* Alterar automaticamente o status do pedido:
+
+  * Em análise
+  * Aguardando agendamento
+  * Agendado
+  * Finalizado
+  * Cancelado
+
+4. Fila de Espera
+   O usuário deve poder:
+
+* Ver sua posição atual na fila.
+* Ver estimativa de atendimento.
+* Receber atualização automática da posição.
+* Visualizar quantidade de pessoas na frente.
+* Atualizar a página sem perder dados.
+
+5. Página de Detalhes da Visita
+   Mostrar:
+
+* Data da visita.
+* Horário.
+* Nome do profissional.
+* Unidade de saúde.
+* Observações médicas.
+* Status do atendimento.
+* Possibilidade de cancelar ou remarcar.
+
+6. Painel Administrativo
+   Criar área administrativa separada para funcionários:
+
+* Login administrativo.
+* Gerenciamento de pacientes.
+* Aprovar/rejeitar solicitações.
+* Alterar posição da fila.
+* Definir datas de visitas.
+* Atualizar status.
+* Visualizar relatórios simples.
+
+7. Banco de Dados
+   Utilizar MySQL.
+   Criar tabelas para:
+
+* Usuários
+* Agendamentos
+* Fila
+* Profissionais
+* Unidades de saúde
+* Histórico de atualizações
+* Administradores
+
+8. Interface e Design
+
+* Interface moderna e limpa.
+* Visual profissional semelhante a sistemas governamentais.
+* Sem emojis.
+* Layout responsivo para celular e computador.
+* Utilizar cores suaves:
+
+  * Branco
+  * Azul claro
+  * Cinza
+* Menu lateral moderno.
+* Cards organizados.
+* Tipografia simples e legível.
+* Animações leves e discretas.
+
+9. Funcionalidades Extras
+
+* Sistema de notificações.
+* Atualização em tempo real da fila usando AJAX.
+* Pesquisa rápida de protocolos.
+* Página de suporte/ajuda.
+* Modo escuro opcional.
+* Exportação de relatórios em PDF.
+
+10. Estrutura do Projeto
+    Organizar o projeto em pastas:
+
+* /css
+* /js
+* /php
+* /uploads
+* /admin
+* /database
+
+Separar:
+
+* Front-end
+* Back-end
+* Conexão com banco
+* APIs internas
+
+11. Segurança
+
+* Senhas criptografadas.
+* Proteção contra SQL Injection.
+* Validação de formulários.
+* Controle de sessão.
+* Sanitização de dados.
+
+12. Entrega Esperada
+    A IA deve gerar:
+
+* Código completo.
+* Estrutura de arquivos.
+* Banco de dados SQL.
+* Interface funcional.
+* Exemplos de dados.
+* Comentários explicando as partes importantes do código.
+* Instruções de instalação local usando XAMPP.
+
+O resultado final deve parecer um sistema real utilizado pelo SUS, com foco em organização, clareza visual, facilidade de uso e desempenho.

@@ -1,0 +1,43 @@
+/* ============================================================
+   MODO ESCURO - SUS AGENDAMENTO
+   ============================================================
+   Este arquivo contem regras para o modo escuro.
+   As classes sao ativadas via JavaScript.
+   Nota: As regras principais de dark mode estao no style.css
+   dentro de body.dark-mode { ... }
+   ============================================================ */
+
+/* Overrides especificos para o modo escuro */
+body.dark-mode .welcome-card {
+  background: linear-gradient(135deg, #002244 0%, #001a33 100%);
+}
+
+body.dark-mode .queue-status-card {
+  background: var(--gray-700);
+}
+
+body.dark-mode .agendamento-header-detalhes {
+  border-bottom-color: var(--gray-600);
+}
+
+body.dark-mode .timeline::before {
+  background: var(--gray-600);
+}
+
+body.dark-mode .timeline-marker {
+  border-color: var(--gray-700);
+}
+
+body.dark-mode .progress-bar {
+  background: var(--gray-600);
+}
+
+body.dark-mode .progress-fill {
+  background: var(--secondary);
+}
+
+body.dark-mode .filter-group select {
+  background: var(--gray-600);
+  border-color: var(--gray-500);
+  color: var(--gray-200);
+}
