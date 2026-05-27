@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $idPaciente = $_SESSION['paciente_id'];
 
     $idEspecialidade = intval(isset($dados['especialidade']) ? $dados['especialidade'] : 0);
-    $idUnidade = intval(isset($dados['unidade']) ? $dados['unidade'] : 0);
+    $idUnidade = isset($dados['unidade']) && !empty($dados['unidade']) ? intval($dados['unidade']) : null;
     $tipoUrgencia = isset($dados['urgencia']) ? $dados['urgencia'] : 'baixa';
     $sintomas = isset($dados['sintomas']) ? $dados['sintomas'] : '';
     $dataPreferencial = isset($dados['data_preferencial']) ? $dados['data_preferencial'] : '';
@@ -50,8 +50,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         if (empty($erro)) {
             $sql = "INSERT INTO agendamentos (id_paciente, id_especialidade, id_unidade, numero_protocolo,
-                    data_preferencial, tipo_urgencia, sintomas, arquivo_anexo, status)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'em_analise')";
+                    data_preferencial, tipo_urgencia, sintomas, arquivo_anexo, data_solicitacao, status)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, NOW(), 'em_analise')";
             $stmt = $conn->prepare($sql);
             $stmt->bind_param("iiisssss", $idPaciente, $idEspecialidade, $idUnidade, $protocolo,
                               $dataPreferencial, $tipoUrgencia, $sintomas, $arquivoNome);
